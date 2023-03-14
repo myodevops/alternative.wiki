@@ -1,2 +1,2 @@
-# ALTERnative AdminLTE
+## ALTERnative AdminLTE
 This package integrate the Laravel package [jeroennoten / Laravel-AdminLTE](https://github.com/jeroennoten/Laravel-AdminLTE) to further expand its functionality. It adds the necessary dependencies to work with the advantage of the functionality of the Laravel-AdminLTE package, but integrating other advanced packages to better manage the user interface with AdminLTE. It also provides a data management system in forms and grids that is quick and easy to configure.
