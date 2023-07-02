@@ -5,3 +5,8 @@ mindmap
     API
     Wiew
 ```
+```plantuml
++ datatable
+++ API
+++ Wiew
+```
